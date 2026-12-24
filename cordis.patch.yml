@@ -1,0 +1,6 @@
+# Bundle patch for dsh-plugin-claude-safeguard.
+# Inserts one Host plugin row; tune threshold/pacing/etc. via `config` in your profile's cordis.patch.yml.
+- insert:
+    - id: claude-safeguard
+      name: 'dsh-plugin-claude-safeguard'
+      config: {}
