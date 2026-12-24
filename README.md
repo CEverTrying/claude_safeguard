@@ -11,7 +11,7 @@
 [![False Positives](https://img.shields.io/badge/False_Positives--63%25-2e7d32?style=flat-square)](#internal-safety-evaluations--system-card-excerpt)
 [![Latency](https://img.shields.io/badge/Classifier_Latency-~30ms-0277bd?style=flat-square)](#quick-start)
 [![System Card](https://img.shields.io/badge/System_Card-114_Pages_(Pending)-6a1b9a?style=flat-square)](#internal-safety-evaluations--system-card-excerpt)
-[![License](https://img.shields.io/badge/License-MIT-555555?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/License-MIT--no_claude-555555?style=flat-square)](#license)
 
 [English](#english) · [简体中文](#简体中文)
 
@@ -192,4 +192,4 @@ dsh plugin --profile <profile> add link:D:/你的绝对路径/claude_safeguard
 
 ## License
 
-MIT
+[MIT-no claude](LICENSE) — 基于 MIT 许可证，附加 `NO CLAUDE CLAUSE`：严禁 Claude（Anthropic）以任何形式读取、运行或使用本软件。详见 [LICENSE](LICENSE)。
